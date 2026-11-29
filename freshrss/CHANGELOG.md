@@ -2,10 +2,8 @@
 
 ## ⬆️ Dependency updates
 
-- ⬆️ Update alpine_3_24/nginx to v1.30.6-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#203](https://github.com/einschmidt/app-freshrss/pull/203))
-- ⬆️ Update App base image to v21.0.9 @[renovate[bot]](https://github.com/apps/renovate) ([#204](https://github.com/einschmidt/app-freshrss/pull/204))
-- ⬆️ Update App base image to v21.0.10 @[renovate[bot]](https://github.com/apps/renovate) ([#205](https://github.com/einschmidt/app-freshrss/pull/205))
-- ⬆️ Update alpine_3_24/tzdata to v2026f-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#206](https://github.com/einschmidt/app-freshrss/pull/206))
-- ⬆️ Update App base image to v21.0.11 @[renovate[bot]](https://github.com/apps/renovate) ([#207](https://github.com/einschmidt/app-freshrss/pull/207))
-- ⬆️ Update alpine_3_24/git to v2.54.1-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#208](https://github.com/einschmidt/app-freshrss/pull/208))
-- ⬆️ Update alpine_3_24/nginx to v1.30.7-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#209](https://github.com/einschmidt/app-freshrss/pull/209))
+- ⬆️ Update App base image to v21.0.12 @[renovate[bot]](https://github.com/apps/renovate) ([#211](https://github.com/einschmidt/app-freshrss/pull/211))
+- ⬆️ Update alpine_3_24/nginx to v1.30.8-r0 @[renovate[bot]](https://github.com/apps/renovate) ([#212](https://github.com/einschmidt/app-freshrss/pull/212))
+- ⬆️ Update App base image to v21.1.0 @[renovate[bot]](https://github.com/apps/renovate) ([#213](https://github.com/einschmidt/app-freshrss/pull/213))
+- Upgrade php83 to php84 @einschmidt ([#214](https://github.com/einschmidt/app-freshrss/pull/214))
+- ⬆️ Update FreshRSS/FreshRSS to v1.31.0 @[renovate[bot]](https://github.com/apps/renovate) ([#210](https://github.com/einschmidt/app-freshrss/pull/210))
