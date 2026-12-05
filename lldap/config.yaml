@@ -1,5 +1,5 @@
 name: LLDAP
-version: 0.1.3
+version: 0.1.4
 slug: lldap
 description: Lightweight Authentication Server
 url: https://github.com/einschmidt/app-lldap
